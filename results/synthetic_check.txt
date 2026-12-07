@@ -1,0 +1,14 @@
+synthetic check, test worst-group accuracy (%):
+  ERM                   60.9
+  GroupDRO              89.2
+  JTT                   88.6
+  DFR                   89.1
+  IRM                   89.1
+  ISR-Mean              89.2
+  SignShift-proj        89.2
+  SignShift+DFR         88.6
+  SignShift-pen         88.0
+  SignShift-coord       60.6
+  ERM (no GL)           60.9
+  SignShift (no GL)     71.7
+sign-reversing directions found: 1

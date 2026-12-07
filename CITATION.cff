@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "SignShift: Detecting and Removing Sign-Reversing Directions in Frozen Pretrained Representations"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+license: MIT
+repository-code: "https://github.com/asif1424/SignShift"
+date-released: 2026-12-07

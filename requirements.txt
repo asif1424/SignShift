@@ -1,0 +1,11 @@
+# Google Colab provides torch, torchvision, transformers, datasets, numpy, scipy, matplotlib.
+# The notebook installs wilds and folktables itself when a dataset needs them.
+torch
+torchvision
+transformers
+datasets
+numpy
+scipy
+matplotlib
+wilds
+folktables

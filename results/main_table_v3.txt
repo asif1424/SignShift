@@ -1,0 +1,28 @@
+waterbirds / clip  (n_train 4,795, environments 2)
+  method                   worst-group         average
+  ERM                      51.3 ±  2.1     95.6 ±  0.5
+  GroupDRO                 79.3 ±  1.1     92.3 ±  0.3
+  JTT                      56.4 ±  1.5     92.1 ±  0.1
+  IRM                      67.2 ±  0.8     94.4 ±  0.1
+  ISR-Mean                 70.0 ±  1.0     94.1 ±  0.2
+  DFR                      84.0 ±  0.7     84.2 ±  0.6
+  SignShift-proj           70.1 ±  1.0     94.0 ±  0.2
+  SignShift-pen            66.3 ±  0.9     95.2 ±  0.2
+  SignShift+DFR            85.1 ±  1.1     85.7 ±  1.5
+  SignShift-coord          47.1 ±  1.0     94.8 ±  0.2
+  ERM (no GL)              51.1 ±  2.8     95.9 ±  0.4
+
+waterbirds / resnet50  (n_train 4,795, environments 2)
+  method                   worst-group         average
+  ERM                      63.1 ±  0.4     96.4 ±  0.3
+  GroupDRO                 81.8 ±  0.6     95.0 ±  0.3
+  JTT                      65.9 ±  2.1     95.4 ±  0.9
+  IRM                      73.4 ±  0.5     95.5 ±  0.1
+  ISR-Mean                 73.9 ±  0.8     95.3 ±  0.4
+  DFR                      87.3 ±  0.9     91.0 ±  1.7
+  SignShift-proj           73.7 ±  0.9     95.2 ±  0.4
+  SignShift-pen            73.7 ±  0.5     95.9 ±  0.1
+  SignShift+DFR            87.2 ±  1.1     91.2 ±  1.4
+  SignShift-coord          64.9 ±  1.6     96.2 ±  0.2
+  ERM (no GL)              62.6 ±  0.5     96.9 ±  0.0
+  SignShift (no GL)        43.5 ±  0.5     92.8 ±  0.4
